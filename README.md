@@ -23,7 +23,7 @@ The `.circ` file contains these circuits:
 ## My contribution
 
 - I designed the **hardwired control unit** and the **instruction register** by hand.
-- * Other modules (ALU, registers, stack, and frame buffer) were developed collaboratively by team members.
+- Other modules (ALU, registers, stack, and frame buffer) were developed collaboratively by team members.
 
 ## Instruction set
 
